@@ -1,0 +1,1408 @@
+{
+  "deck": "rider-waite",
+  "cards": [
+    {
+      "id": "min_wa_ace",
+      "name": "Ace of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "ace",
+      "keywords_upright": [
+        "spark",
+        "initiative",
+        "creative surge",
+        "potential"
+      ],
+      "keywords_reversed": [
+        "delay",
+        "false start",
+        "scattered energy",
+        "blocked"
+      ],
+      "short_upright": "Raw fire looking for form; a bold opening or rush of ideas.",
+      "short_reversed": "The match won’t catch yet; narrow focus before striking again.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Wands01.jpg/250px-Wands01.jpg"
+    },
+    {
+      "id": "min_wa_2",
+      "name": "2 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "2",
+      "keywords_upright": [
+        "planning",
+        "foresight",
+        "dominion",
+        "decision"
+      ],
+      "keywords_reversed": [
+        "hesitation",
+        "comfort zone",
+        "fear of expansion",
+        "indecision"
+      ],
+      "short_upright": "A plan surveys the horizon; choose a direction and commit.",
+      "short_reversed": "Vision stalls at the window; step out or the moment cools.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Wands02.jpg/250px-Wands02.jpg"
+    },
+    {
+      "id": "min_wa_3",
+      "name": "3 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "3",
+      "keywords_upright": [
+        "progress",
+        "expansion",
+        "momentum",
+        "long view"
+      ],
+      "keywords_reversed": [
+        "delays",
+        "limited reach",
+        "setbacks",
+        "miscalculation"
+      ],
+      "short_upright": "Ships go out or return; efforts begin to pay and broaden.",
+      "short_reversed": "Timelines slip; adjust scope and refresh your logistics.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Wands03.jpg/250px-Wands03.jpg"
+    },
+    {
+      "id": "min_wa_4",
+      "name": "4 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "4",
+      "keywords_upright": [
+        "stability",
+        "homecoming",
+        "celebration",
+        "milestone"
+      ],
+      "keywords_reversed": [
+        "unfinished",
+        "tension at home",
+        "fragile base",
+        "postponed"
+      ],
+      "short_upright": "A threshold festivity; foundations prove strong enough to rejoice.",
+      "short_reversed": "The party feels premature; secure the base before banners.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wands04.jpg/250px-Wands04.jpg"
+    },
+    {
+      "id": "min_wa_5",
+      "name": "5 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "5",
+      "keywords_upright": [
+        "competition",
+        "sparring",
+        "chaos",
+        "testing"
+      ],
+      "keywords_reversed": [
+        "avoidance",
+        "inner conflict",
+        "unproductive strife",
+        "fatigue"
+      ],
+      "short_upright": "Energetic clash sharpens skill; rough‑and‑tumble practice.",
+      "short_reversed": "Bickering without aim drains fire; name rules or step back.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Wands05.jpg/250px-Wands05.jpg"
+    },
+    {
+      "id": "min_wa_6",
+      "name": "6 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "6",
+      "keywords_upright": [
+        "recognition",
+        "victory",
+        "support",
+        "visibility"
+      ],
+      "keywords_reversed": [
+        "fall from favor",
+        "ego",
+        "doubt",
+        "hollow win"
+      ],
+      "short_upright": "Laurels earned; accept applause and share credit.",
+      "short_reversed": "Applause fades or rings false; return to substance over show.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Wands06.jpg/250px-Wands06.jpg"
+    },
+    {
+      "id": "min_wa_7",
+      "name": "7 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "7",
+      "keywords_upright": [
+        "defense",
+        "standing ground",
+        "advantage",
+        "courage"
+      ],
+      "keywords_reversed": [
+        "overwhelm",
+        "exhaustion",
+        "giving in",
+        "paranoia"
+      ],
+      "short_upright": "Hold the high ground; conviction beats numbers.",
+      "short_reversed": "Too many fronts to defend; choose battles and rest.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Wands07.jpg/250px-Wands07.jpg"
+    },
+    {
+      "id": "min_wa_8",
+      "name": "8 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "8",
+      "keywords_upright": [
+        "speed",
+        "messages",
+        "movement",
+        "green light"
+      ],
+      "keywords_reversed": [
+        "stall",
+        "misfire",
+        "mixed signals",
+        "scatter"
+      ],
+      "short_upright": "Arrows fly; events accelerate toward resolution.",
+      "short_reversed": "Momentum tangles; slow down to aim true.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Wands08.jpg/250px-Wands08.jpg"
+    },
+    {
+      "id": "min_wa_9",
+      "name": "9 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "9",
+      "keywords_upright": [
+        "resilience",
+        "last stand",
+        "boundaries",
+        "persistence"
+      ],
+      "keywords_reversed": [
+        "weariness",
+        "hypervigilance",
+        "cynicism",
+        "giving up"
+      ],
+      "short_upright": "Bruised but unbroken; guard your gains and pace yourself.",
+      "short_reversed": "Guarding becomes gating; lower the drawbridge to recover.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Wands09.jpg/250px-Wands09.jpg"
+    },
+    {
+      "id": "min_wa_10",
+      "name": "10 of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "10",
+      "keywords_upright": [
+        "burden",
+        "overload",
+        "responsibility",
+        "strain"
+      ],
+      "keywords_reversed": [
+        "release",
+        "delegation",
+        "collapse",
+        "misplaced duty"
+      ],
+      "short_upright": "Success brings weight; redistribute before it bends you.",
+      "short_reversed": "Put some bundles down; not every task is yours.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wands10.jpg/250px-Wands10.jpg"
+    },
+    {
+      "id": "min_wa_page",
+      "name": "Page of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "page",
+      "keywords_upright": [
+        "messenger",
+        "curiosity",
+        "play",
+        "exploration"
+      ],
+      "keywords_reversed": [
+        "restlessness",
+        "impulsivity",
+        "immaturity",
+        "diversion"
+      ],
+      "short_upright": "A lively spark invites adventure and experiments.",
+      "short_reversed": "Chasing every flicker; channel curiosity into one flame.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Wands11.jpg/250px-Wands11.jpg"
+    },
+    {
+      "id": "min_wa_knight",
+      "name": "Knight of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "knight",
+      "keywords_upright": [
+        "boldness",
+        "pursuit",
+        "heat",
+        "risk‑taking"
+      ],
+      "keywords_reversed": [
+        "reckless",
+        "inconstant",
+        "burnout",
+        "drama"
+      ],
+      "short_upright": "Charge with passion; momentum conquers inertia.",
+      "short_reversed": "Gallop without map; slow enough to steer the fire.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Wands12.jpg/250px-Wands12.jpg"
+    },
+    {
+      "id": "min_wa_queen",
+      "name": "Queen of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "queen",
+      "keywords_upright": [
+        "magnetism",
+        "confidence",
+        "warmth",
+        "leadership"
+      ],
+      "keywords_reversed": [
+        "jealousy",
+        "demanding",
+        "self‑doubt",
+        "shrinking"
+      ],
+      "short_upright": "Charisma plus competence; spark others to act.",
+      "short_reversed": "Heat turns to heat‑seeking; center without scorching.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Wands13.jpg/250px-Wands13.jpg"
+    },
+    {
+      "id": "min_wa_king",
+      "name": "King of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": "king",
+      "keywords_upright": [
+        "vision",
+        "entrepreneurship",
+        "inspiration",
+        "authority"
+      ],
+      "keywords_reversed": [
+        "dictation",
+        "restless rule",
+        "grandstanding",
+        "stagnant vision"
+      ],
+      "short_upright": "Set the direction and embolden the room to follow.",
+      "short_reversed": "Command without course; reconnect vision to reality.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Wands14.jpg/250px-Wands14.jpg"
+    },
+    {
+      "id": "min_cu_ace",
+      "name": "Ace of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "ace",
+      "keywords_upright": [
+        "new feeling",
+        "openness",
+        "compassion",
+        "flow"
+      ],
+      "keywords_reversed": [
+        "emotional block",
+        "closed off",
+        "emptiness",
+        "hesitation"
+      ],
+      "short_upright": "Heart overflows; offer and receive freely.",
+      "short_reversed": "Cup turned down; make space for feeling to move again.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Cups01.jpg/250px-Cups01.jpg"
+    },
+    {
+      "id": "min_cu_2",
+      "name": "2 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "2",
+      "keywords_upright": [
+        "union",
+        "mutuality",
+        "rapport",
+        "truce"
+      ],
+      "keywords_reversed": [
+        "imbalance",
+        "misunderstanding",
+        "disharmony",
+        "unequal give/take"
+      ],
+      "short_upright": "A meeting of hearts; reciprocity builds trust.",
+      "short_reversed": "Connection misaligned; repair terms or release gently.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Cups02.jpg/250px-Cups02.jpg"
+    },
+    {
+      "id": "min_cu_3",
+      "name": "3 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "3",
+      "keywords_upright": [
+        "friendship",
+        "community",
+        "joy",
+        "toasting"
+      ],
+      "keywords_reversed": [
+        "overindulgence",
+        "exclusion",
+        "gossip",
+        "third‑wheel"
+      ],
+      "short_upright": "Circle of support; celebrate small and often.",
+      "short_reversed": "Too much party or politics; recalibrate the mix.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Cups03.jpg/250px-Cups03.jpg"
+    },
+    {
+      "id": "min_cu_4",
+      "name": "4 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "4",
+      "keywords_upright": [
+        "apathy",
+        "reassessment",
+        "boredom",
+        "pause"
+      ],
+      "keywords_reversed": [
+        "re‑engage",
+        "gratitude",
+        "opportunity seen",
+        "stirring"
+      ],
+      "short_upright": "Sated yet unsparked; look up—an offer hovers.",
+      "short_reversed": "Mood lifts as you say yes to the overlooked cup.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Cups04.jpg/250px-Cups04.jpg"
+    },
+    {
+      "id": "min_cu_5",
+      "name": "5 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "5",
+      "keywords_upright": [
+        "loss",
+        "regret",
+        "mourning",
+        "fixation"
+      ],
+      "keywords_reversed": [
+        "acceptance",
+        "perspective",
+        "moving on",
+        "learning"
+      ],
+      "short_upright": "Grief narrows vision to spilled cups.",
+      "short_reversed": "Turn to what remains; crossing begins with one step.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cups05.jpg/250px-Cups05.jpg"
+    },
+    {
+      "id": "min_cu_6",
+      "name": "6 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "6",
+      "keywords_upright": [
+        "nostalgia",
+        "innocence",
+        "kindness",
+        "memory"
+      ],
+      "keywords_reversed": [
+        "clinging to past",
+        "idealizing",
+        "stuckness",
+        "naïveté"
+      ],
+      "short_upright": "Sweet return softens the present; share simple care.",
+      "short_reversed": "Yesterday overruns today; carry the gift, not the glass case.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Cups06.jpg/250px-Cups06.jpg"
+    },
+    {
+      "id": "min_cu_7",
+      "name": "7 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "7",
+      "keywords_upright": [
+        "fantasy",
+        "choices",
+        "temptation",
+        "imagination"
+      ],
+      "keywords_reversed": [
+        "illusion",
+        "overwhelm",
+        "avoidance",
+        "indecision"
+      ],
+      "short_upright": "Many glittering options; choose one and test it.",
+      "short_reversed": "Castles of mist; ground a dream in one concrete step.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cups07.jpg/250px-Cups07.jpg"
+    },
+    {
+      "id": "min_cu_8",
+      "name": "8 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "8",
+      "keywords_upright": [
+        "departure",
+        "search",
+        "inner call",
+        "letting go"
+      ],
+      "keywords_reversed": [
+        "avoidance",
+        "fear of loss",
+        "drifting",
+        "half‑measures"
+      ],
+      "short_upright": "Leave full cups to seek a truer spring.",
+      "short_reversed": "Walking in circles; name the quest and commit.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Cups08.jpg/250px-Cups08.jpg"
+    },
+    {
+      "id": "min_cu_9",
+      "name": "9 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "9",
+      "keywords_upright": [
+        "satisfaction",
+        "wish fulfilled",
+        "comfort",
+        "contentment"
+      ],
+      "keywords_reversed": [
+        "smugness",
+        "excess",
+        "plateau",
+        "hollow comfort"
+      ],
+      "short_upright": "Enjoy the feast; gratitude seals the luck.",
+      "short_reversed": "Complacency dulls flavor; share or evolve the wish.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Cups09.jpg/250px-Cups09.jpg"
+    },
+    {
+      "id": "min_cu_10",
+      "name": "10 of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "10",
+      "keywords_upright": [
+        "harmony",
+        "belonging",
+        "blessing",
+        "home"
+      ],
+      "keywords_reversed": [
+        "fracture",
+        "facade",
+        "misaligned values",
+        "strain"
+      ],
+      "short_upright": "Rainbow moment: alignment of heart and home.",
+      "short_reversed": "Picture perfect but tense; tend the bond, not the image.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cups10.jpg/250px-Cups10.jpg"
+    },
+    {
+      "id": "min_cu_page",
+      "name": "Page of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "page",
+      "keywords_upright": [
+        "sensitivity",
+        "surprise",
+        "dreamer",
+        "message"
+      ],
+      "keywords_reversed": [
+        "moody",
+        "naïve",
+        "distraction",
+        "emotional immaturity"
+      ],
+      "short_upright": "A curious feeling knocks; answer with play.",
+      "short_reversed": "Daydreams without docking; add small acts to imagination.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Cups11.jpg/250px-Cups11.jpg"
+    },
+    {
+      "id": "min_cu_knight",
+      "name": "Knight of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "knight",
+      "keywords_upright": [
+        "romance",
+        "quest",
+        "idealism",
+        "charm"
+      ],
+      "keywords_reversed": [
+        "flakiness",
+        "escapism",
+        "hot‑cold",
+        "projection"
+      ],
+      "short_upright": "Follow the grail with grace and sincerity.",
+      "short_reversed": "Chasing a mirage; reality‑check the quest.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Cups12.jpg/250px-Cups12.jpg"
+    },
+    {
+      "id": "min_cu_queen",
+      "name": "Queen of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "queen",
+      "keywords_upright": [
+        "empathy",
+        "intuition",
+        "care",
+        "depth"
+      ],
+      "keywords_reversed": [
+        "overgiving",
+        "clouded",
+        "withdrawing",
+        "self‑neglect"
+      ],
+      "short_upright": "Hold steady waters; feel fully, respond wisely.",
+      "short_reversed": "Pouring from an empty cup; replenish your tide.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Cups13.jpg/250px-Cups13.jpg"
+    },
+    {
+      "id": "min_cu_king",
+      "name": "King of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": "king",
+      "keywords_upright": [
+        "emotional mastery",
+        "calm leadership",
+        "compassion",
+        "diplomacy"
+      ],
+      "keywords_reversed": [
+        "emotional suppression",
+        "manipulation",
+        "instability",
+        "moodiness"
+      ],
+      "short_upright": "Steady helm in rough seas; lead with heart and balance.",
+      "short_reversed": "Under or over‑feeling; re‑center to steer the ship.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cups14.jpg/250px-Cups14.jpg"
+    },
+    {
+      "id": "min_sw_ace",
+      "name": "Ace of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "ace",
+      "keywords_upright": [
+        "clarity",
+        "truth",
+        "breakthrough",
+        "decision"
+      ],
+      "keywords_reversed": [
+        "confusion",
+        "misuse",
+        "clouded judgment",
+        "indecision"
+      ],
+      "short_upright": "A keen idea cuts through fog; speak the clear edge.",
+      "short_reversed": "Blunted logic; gather facts and hone the blade.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Swords01.jpg/250px-Swords01.jpg"
+    },
+    {
+      "id": "min_sw_2",
+      "name": "2 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "2",
+      "keywords_upright": [
+        "stalemate",
+        "guardedness",
+        "choice",
+        "equilibrium"
+      ],
+      "keywords_reversed": [
+        "decision made",
+        "exposure",
+        "overwhelm",
+        "bias"
+      ],
+      "short_upright": "Crossed blades pause action; feel and think before choosing.",
+      "short_reversed": "Blindfold slips; choose with imperfect information anyway.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Swords02.jpg/250px-Swords02.jpg"
+    },
+    {
+      "id": "min_sw_3",
+      "name": "3 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "3",
+      "keywords_upright": [
+        "heartbreak",
+        "truth sting",
+        "severance",
+        "sorrow"
+      ],
+      "keywords_reversed": [
+        "release",
+        "communication",
+        "healing",
+        "forgiveness"
+      ],
+      "short_upright": "A painful insight pierces illusions; grief is honest.",
+      "short_reversed": "The rain passes as truth is spoken and felt.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Swords03.jpg/250px-Swords03.jpg"
+    },
+    {
+      "id": "min_sw_4",
+      "name": "4 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "4",
+      "keywords_upright": [
+        "rest",
+        "recuperation",
+        "silence",
+        "truce"
+      ],
+      "keywords_reversed": [
+        "restlessness",
+        "delay",
+        "forced activity",
+        "burnout"
+      ],
+      "short_upright": "Withdraw to mend and order the mind.",
+      "short_reversed": "Skipping recovery prolongs the battle; schedule stillness.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Swords04.jpg/250px-Swords04.jpg"
+    },
+    {
+      "id": "min_sw_5",
+      "name": "5 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "5",
+      "keywords_upright": [
+        "pyrrhic win",
+        "conflict",
+        "self‑interest",
+        "humiliation"
+      ],
+      "keywords_reversed": [
+        "making amends",
+        "learning",
+        "compromise",
+        "walking away"
+      ],
+      "short_upright": "Win the point, lose the room; examine the cost.",
+      "short_reversed": "Put swords down; repair what can be repaired.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Swords05.jpg/250px-Swords05.jpg"
+    },
+    {
+      "id": "min_sw_6",
+      "name": "6 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "6",
+      "keywords_upright": [
+        "transition",
+        "passage",
+        "recovery",
+        "help"
+      ],
+      "keywords_reversed": [
+        "stuck",
+        "unfinished business",
+        "relapse",
+        "delay"
+      ],
+      "short_upright": "Crossing to calmer water with needed assistance.",
+      "short_reversed": "Old currents pull back; tie loose ends for real passage.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Swords06.jpg/250px-Swords06.jpg"
+    },
+    {
+      "id": "min_sw_7",
+      "name": "7 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "7",
+      "keywords_upright": [
+        "strategy",
+        "stealth",
+        "independence",
+        "ingenuity"
+      ],
+      "keywords_reversed": [
+        "deceit",
+        "getting caught",
+        "self‑deception",
+        "isolation"
+      ],
+      "short_upright": "Think sideways; a clever move avoids a crowd fight.",
+      "short_reversed": "Cutting corners cuts trust; align tactics with values.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Swords07.jpg/250px-Swords07.jpg"
+    },
+    {
+      "id": "min_sw_8",
+      "name": "8 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "8",
+      "keywords_upright": [
+        "restriction",
+        "fear",
+        "overthinking",
+        "bind"
+      ],
+      "keywords_reversed": [
+        "release",
+        "perspective",
+        "agency",
+        "untie"
+      ],
+      "short_upright": "Bound by stories; loosen the knot with a new angle.",
+      "short_reversed": "A small step proves the ropes are looser than believed.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Swords08.jpg/250px-Swords08.jpg"
+    },
+    {
+      "id": "min_sw_9",
+      "name": "9 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "9",
+      "keywords_upright": [
+        "anxiety",
+        "night thoughts",
+        "guilt",
+        "rumination"
+      ],
+      "keywords_reversed": [
+        "relief",
+        "support",
+        "confession",
+        "perspective"
+      ],
+      "short_upright": "Mind at midnight; name fears and let light in.",
+      "short_reversed": "Share the burden; dawn shrinks the shadows.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Swords09.jpg/250px-Swords09.jpg"
+    },
+    {
+      "id": "min_sw_10",
+      "name": "10 of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "10",
+      "keywords_upright": [
+        "ending",
+        "collapse",
+        "rock bottom",
+        "finality"
+      ],
+      "keywords_reversed": [
+        "recovery",
+        "regeneration",
+        "inevitable dawn",
+        "release"
+      ],
+      "short_upright": "A cycle ends conclusively; the sky brightens beyond.",
+      "short_reversed": "Pull the swords, stand slowly; new day anyway.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Swords10.jpg/250px-Swords10.jpg"
+    },
+    {
+      "id": "min_sw_page",
+      "name": "Page of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "page",
+      "keywords_upright": [
+        "curiosity",
+        "watchfulness",
+        "ideas",
+        "questions"
+      ],
+      "keywords_reversed": [
+        "gossip",
+        "edginess",
+        "scattered talk",
+        "defensiveness"
+      ],
+      "short_upright": "Quick mind scouts possibilities; learn by asking.",
+      "short_reversed": "Words as wind; ground curiosity in listening.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Swords11.jpg/250px-Swords11.jpg"
+    },
+    {
+      "id": "min_sw_knight",
+      "name": "Knight of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "knight",
+      "keywords_upright": [
+        "charge",
+        "argument",
+        "mission",
+        "speed"
+      ],
+      "keywords_reversed": [
+        "rashness",
+        "tunnel vision",
+        "cruelty",
+        "burnout"
+      ],
+      "short_upright": "Swift action in service of a clear thesis.",
+      "short_reversed": "Outruns nuance; slow enough to include facts.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Swords12.jpg/250px-Swords12.jpg"
+    },
+    {
+      "id": "min_sw_queen",
+      "name": "Queen of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "queen",
+      "keywords_upright": [
+        "discernment",
+        "candor",
+        "independence",
+        "boundaries"
+      ],
+      "keywords_reversed": [
+        "coldness",
+        "bitterness",
+        "isolation",
+        "overcritical"
+      ],
+      "short_upright": "Speak clean truth with empathy and edges.",
+      "short_reversed": "Honesty without heart cuts too deep; temper with care.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Swords13.jpg/250px-Swords13.jpg"
+    },
+    {
+      "id": "min_sw_king",
+      "name": "King of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": "king",
+      "keywords_upright": [
+        "reason",
+        "structure",
+        "judgment",
+        "authority"
+      ],
+      "keywords_reversed": [
+        "rigidity",
+        "abuse of logic",
+        "detachment",
+        "legalism"
+      ],
+      "short_upright": "Lead by clear thought and fair process.",
+      "short_reversed": "Rules without wisdom; reconnect law to justice.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Swords14.jpg/250px-Swords14.jpg"
+    },
+    {
+      "id": "min_pe_ace",
+      "name": "Ace of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "ace",
+      "keywords_upright": [
+        "seed",
+        "offer",
+        "resource",
+        "opportunity"
+      ],
+      "keywords_reversed": [
+        "missed chance",
+        "shortage",
+        "unsure value",
+        "delay"
+      ],
+      "short_upright": "A tangible door opens—money, work, health, place.",
+      "short_reversed": "The soil isn’t ready; prepare ground before planting.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Pents01.jpg/250px-Pents01.jpg"
+    },
+    {
+      "id": "min_pe_2",
+      "name": "2 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "2",
+      "keywords_upright": [
+        "juggling",
+        "adaptability",
+        "balance",
+        "priorities"
+      ],
+      "keywords_reversed": [
+        "overcommitted",
+        "imbalance",
+        "drops",
+        "time drain"
+      ],
+      "short_upright": "Keep things moving; rhythm manages the load.",
+      "short_reversed": "Too many balls; simplify before one falls.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Pents02.jpg/250px-Pents02.jpg"
+    },
+    {
+      "id": "min_pe_3",
+      "name": "3 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "3",
+      "keywords_upright": [
+        "teamwork",
+        "craft",
+        "planning",
+        "recognition"
+      ],
+      "keywords_reversed": [
+        "misalignment",
+        "poor planning",
+        "soloing",
+        "quality issues"
+      ],
+      "short_upright": "Skilled collaboration builds something lasting.",
+      "short_reversed": "Blueprints clash; align roles and standards.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pents03.jpg/250px-Pents03.jpg"
+    },
+    {
+      "id": "min_pe_4",
+      "name": "4 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "4",
+      "keywords_upright": [
+        "security",
+        "holding",
+        "control",
+        "conservation"
+      ],
+      "keywords_reversed": [
+        "greed",
+        "stagnation",
+        "fear",
+        "closed grip"
+      ],
+      "short_upright": "Stability through stewardship; know what you keep and why.",
+      "short_reversed": "Clutching blocks flow; loosen to grow.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Pents04.jpg/250px-Pents04.jpg"
+    },
+    {
+      "id": "min_pe_5",
+      "name": "5 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "5",
+      "keywords_upright": [
+        "hardship",
+        "exclusion",
+        "lack",
+        "illness"
+      ],
+      "keywords_reversed": [
+        "assistance",
+        "resilience",
+        "sanctuary",
+        "recovery"
+      ],
+      "short_upright": "Cold stretch outside; help exists—ask and accept.",
+      "short_reversed": "Door opens with humility and solidarity.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pents05.jpg/250px-Pents05.jpg"
+    },
+    {
+      "id": "min_pe_6",
+      "name": "6 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "6",
+      "keywords_upright": [
+        "giving/receiving",
+        "charity",
+        "fairness",
+        "support"
+      ],
+      "keywords_reversed": [
+        "strings attached",
+        "imbalance",
+        "debt",
+        "pride"
+      ],
+      "short_upright": "Resources circulate; practice fair exchange.",
+      "short_reversed": "Power dynamics skew; give cleanly or set clearer terms.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Pents06.jpg/250px-Pents06.jpg"
+    },
+    {
+      "id": "min_pe_7",
+      "name": "7 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "7",
+      "keywords_upright": [
+        "assessment",
+        "patience",
+        "slow growth",
+        "investment"
+      ],
+      "keywords_reversed": [
+        "impatience",
+        "poor return",
+        "doubt",
+        "changing course"
+      ],
+      "short_upright": "Pause to check yield; long games need pacing.",
+      "short_reversed": "If the soil is wrong, transplant rather than wait.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pents07.jpg/250px-Pents07.jpg"
+    },
+    {
+      "id": "min_pe_8",
+      "name": "8 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "8",
+      "keywords_upright": [
+        "apprenticeship",
+        "skill‑building",
+        "focus",
+        "craft"
+      ],
+      "keywords_reversed": [
+        "monotony",
+        "workaholism",
+        "corner‑cutting",
+        "distraction"
+      ],
+      "short_upright": "Brick by brick mastery; consistent, humble practice.",
+      "short_reversed": "Quality slips when rushed; re‑commit to craft.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Pents08.jpg/250px-Pents08.jpg"
+    },
+    {
+      "id": "min_pe_9",
+      "name": "9 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "9",
+      "keywords_upright": [
+        "self‑reliance",
+        "comfort",
+        "taste",
+        "independence"
+      ],
+      "keywords_reversed": [
+        "over‑isolation",
+        "keeping up",
+        "misplaced value",
+        "financial worry"
+      ],
+      "short_upright": "Enjoy earned ease and good boundaries.",
+      "short_reversed": "Luxury without connection feels thin; invite trusted company.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Pents09.jpg/250px-Pents09.jpg"
+    },
+    {
+      "id": "min_pe_10",
+      "name": "10 of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "10",
+      "keywords_upright": [
+        "legacy",
+        "home",
+        "wealth",
+        "continuity"
+      ],
+      "keywords_reversed": [
+        "inheritance issues",
+        "family strain",
+        "tenuous base",
+        "short‑termism"
+      ],
+      "short_upright": "Long‑term roots and resources; think beyond one life.",
+      "short_reversed": "Tradition needs updating; align wealth with values.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pents10.jpg/250px-Pents10.jpg"
+    },
+    {
+      "id": "min_pe_page",
+      "name": "Page of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "page",
+      "keywords_upright": [
+        "student",
+        "manifestation",
+        "offer",
+        "curiosity"
+      ],
+      "keywords_reversed": [
+        "lazy",
+        "distraction",
+        "short attention",
+        "unprepared"
+      ],
+      "short_upright": "Hands‑on learner studies a real opportunity.",
+      "short_reversed": "Idea without follow‑through; make a plan you can touch.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Pents11.jpg/250px-Pents11.jpg"
+    },
+    {
+      "id": "min_pe_knight",
+      "name": "Knight of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "knight",
+      "keywords_upright": [
+        "diligence",
+        "routine",
+        "reliability",
+        "steadfast"
+      ],
+      "keywords_reversed": [
+        "stuck",
+        "obsessive",
+        "plodding",
+        "resistance to change"
+      ],
+      "short_upright": "Slow, sure progress; show up and finish.",
+      "short_reversed": "Stability calcifies; adapt the route, keep the goal.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Pents12.jpg/250px-Pents12.jpg"
+    },
+    {
+      "id": "min_pe_queen",
+      "name": "Queen of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "queen",
+      "keywords_upright": [
+        "nurture",
+        "practicality",
+        "comfort",
+        "resourcefulness"
+      ],
+      "keywords_reversed": [
+        "overgiving",
+        "self‑neglect",
+        "material worry",
+        "control"
+      ],
+      "short_upright": "Make the tangible world kind and livable.",
+      "short_reversed": "Care without self‑care drains; replenish stores.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Pents13.jpg/250px-Pents13.jpg"
+    },
+    {
+      "id": "min_pe_king",
+      "name": "King of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": "king",
+      "keywords_upright": [
+        "stewardship",
+        "success",
+        "structure",
+        "provider"
+      ],
+      "keywords_reversed": [
+        "rigidity",
+        "materialism",
+        "risk‑averse",
+        "entitlement"
+      ],
+      "short_upright": "Build sustainable prosperity others can thrive within.",
+      "short_reversed": "Grip too tight and growth stops; lead as a caretaker.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Pents14.jpg/250px-Pents14.jpg"
+    }
+  ],
+  "meta": {
+    "created": "2025-10-08T20:55:43Z"
+  }
+}

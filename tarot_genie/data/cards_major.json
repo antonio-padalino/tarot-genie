@@ -1,0 +1,513 @@
+{
+  "deck": "rider-waite",
+  "cards": [
+    {
+      "id": "maj_00",
+      "name": "The Fool",
+      "arcana": "major",
+      "number": 0,
+      "keywords_upright": [
+        "beginnings",
+        "naiveté",
+        "leap of faith",
+        "spontaneity"
+      ],
+      "keywords_reversed": [
+        "hesitation",
+        "recklessness",
+        "foolhardy",
+        "fear"
+      ],
+      "short_upright": "Setting off without guarantees; trust and curiosity spark the journey.",
+      "short_reversed": "A leap delayed or taken rashly; check footing before you jump.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/RWS_Tarot_00_Fool.jpg/250px-RWS_Tarot_00_Fool.jpg"
+    },
+    {
+      "id": "maj_01",
+      "name": "The Magician",
+      "arcana": "major",
+      "number": 1,
+      "keywords_upright": [
+        "will",
+        "skill",
+        "focus",
+        "manifestation"
+      ],
+      "keywords_reversed": [
+        "scattered",
+        "trickery",
+        "self-doubt",
+        "misuse"
+      ],
+      "short_upright": "Tools on the table; intention channels into concrete action.",
+      "short_reversed": "Power dispersed or misdirected; regain clarity before acting.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/RWS_Tarot_01_Magician.jpg/250px-RWS_Tarot_01_Magician.jpg"
+    },
+    {
+      "id": "maj_02",
+      "name": "The High Priestess",
+      "arcana": "major",
+      "number": 2,
+      "keywords_upright": [
+        "intuition",
+        "secrets",
+        "silence",
+        "inner voice"
+      ],
+      "keywords_reversed": [
+        "blocked intuition",
+        "withheld info",
+        "superficiality"
+      ],
+      "short_upright": "What matters is hidden; listen beneath the noise.",
+      "short_reversed": "Second‑guessing the gut or ignoring the subtext blurs the path.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/RWS_Tarot_02_High_Priestess.jpg/250px-RWS_Tarot_02_High_Priestess.jpg"
+    },
+    {
+      "id": "maj_03",
+      "name": "The Empress",
+      "arcana": "major",
+      "number": 3,
+      "keywords_upright": [
+        "abundance",
+        "care",
+        "creativity",
+        "sensuality"
+      ],
+      "keywords_reversed": [
+        "smothering",
+        "creative block",
+        "neglect"
+      ],
+      "short_upright": "Growth through nurture; ideas and bodies alike want tending.",
+      "short_reversed": "Care curdles into control; give yourself (or others) breathable space.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/RWS_Tarot_03_Empress.jpg/250px-RWS_Tarot_03_Empress.jpg"
+    },
+    {
+      "id": "maj_04",
+      "name": "The Emperor",
+      "arcana": "major",
+      "number": 4,
+      "keywords_upright": [
+        "structure",
+        "authority",
+        "boundaries",
+        "stability"
+      ],
+      "keywords_reversed": [
+        "rigidity",
+        "domineering",
+        "chaos"
+      ],
+      "short_upright": "Order supports ambition; set rules, then lead by them.",
+      "short_reversed": "Control for its own sake collapses; adjust the system, not just the people.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/RWS_Tarot_04_Emperor.jpg/250px-RWS_Tarot_04_Emperor.jpg"
+    },
+    {
+      "id": "maj_05",
+      "name": "The Hierophant",
+      "arcana": "major",
+      "number": 5,
+      "keywords_upright": [
+        "tradition",
+        "teaching",
+        "institutions",
+        "ritual"
+      ],
+      "keywords_reversed": [
+        "rebellion",
+        "empty rules",
+        "dogma"
+      ],
+      "short_upright": "Learn the canon or borrow its scaffolding.",
+      "short_reversed": "Break stale forms; meaning matters more than conformity.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/RWS_Tarot_05_Hierophant.jpg/250px-RWS_Tarot_05_Hierophant.jpg"
+    },
+    {
+      "id": "maj_06",
+      "name": "The Lovers",
+      "arcana": "major",
+      "number": 6,
+      "keywords_upright": [
+        "union",
+        "choice",
+        "values",
+        "attraction"
+      ],
+      "keywords_reversed": [
+        "misalignment",
+        "temptation",
+        "indecision"
+      ],
+      "short_upright": "Alignment between desire and values invites commitment.",
+      "short_reversed": "Attraction without agreement; pick the path that matches your core.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/RWS_Tarot_06_Lovers.jpg/250px-RWS_Tarot_06_Lovers.jpg"
+    },
+    {
+      "id": "maj_07",
+      "name": "The Chariot",
+      "arcana": "major",
+      "number": 7,
+      "keywords_upright": [
+        "drive",
+        "discipline",
+        "victory",
+        "direction"
+      ],
+      "keywords_reversed": [
+        "drift",
+        "aggression",
+        "loss of control"
+      ],
+      "short_upright": "Harness opposing forces and aim them.",
+      "short_reversed": "Willpower without steering skids; recenter before you floor it.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/RWS_Tarot_07_Chariot.jpg/250px-RWS_Tarot_07_Chariot.jpg"
+    },
+    {
+      "id": "maj_08",
+      "name": "Strength",
+      "arcana": "major",
+      "number": 8,
+      "keywords_upright": [
+        "fortitude",
+        "gentleness",
+        "courage",
+        "restraint"
+      ],
+      "keywords_reversed": [
+        "doubt",
+        "avoidance",
+        "forcefulness"
+      ],
+      "short_upright": "Quiet bravery tames the beast; compassion is leverage.",
+      "short_reversed": "Muscling through backfires; courage asks for patience too.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/RWS_Tarot_08_Strength.jpg/250px-RWS_Tarot_08_Strength.jpg"
+    },
+    {
+      "id": "maj_09",
+      "name": "The Hermit",
+      "arcana": "major",
+      "number": 9,
+      "keywords_upright": [
+        "solitude",
+        "search",
+        "wisdom",
+        "guidance"
+      ],
+      "keywords_reversed": [
+        "isolation",
+        "aimless retreat",
+        "disconnection"
+      ],
+      "short_upright": "Step back to see the pattern; then share the lantern.",
+      "short_reversed": "Withdrawing becomes hiding; return with what you’ve learned.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/RWS_Tarot_09_Hermit.jpg/250px-RWS_Tarot_09_Hermit.jpg"
+    },
+    {
+      "id": "maj_10",
+      "name": "Wheel of Fortune",
+      "arcana": "major",
+      "number": 10,
+      "keywords_upright": [
+        "cycles",
+        "chance",
+        "turning point",
+        "karma"
+      ],
+      "keywords_reversed": [
+        "resistance",
+        "stagnation",
+        "bad timing"
+      ],
+      "short_upright": "The pattern shifts; ride the turn with grace.",
+      "short_reversed": "Clinging to the last season stalls the next.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/RWS_Tarot_10_Wheel_of_Fortune.jpg/250px-RWS_Tarot_10_Wheel_of_Fortune.jpg"
+    },
+    {
+      "id": "maj_11",
+      "name": "Justice",
+      "arcana": "major",
+      "number": 11,
+      "keywords_upright": [
+        "fairness",
+        "cause/effect",
+        "truth",
+        "accountability"
+      ],
+      "keywords_reversed": [
+        "bias",
+        "avoidance",
+        "unfairness"
+      ],
+      "short_upright": "Own your choices; balance follows disclosure.",
+      "short_reversed": "Dodging responsibility compounds the debt.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/RWS_Tarot_11_Justice.jpg/250px-RWS_Tarot_11_Justice.jpg"
+    },
+    {
+      "id": "maj_12",
+      "name": "The Hanged Man",
+      "arcana": "major",
+      "number": 12,
+      "keywords_upright": [
+        "suspension",
+        "sacrifice",
+        "new view",
+        "surrender"
+      ],
+      "keywords_reversed": [
+        "stalling",
+        "martyrdom",
+        "stubbornness"
+      ],
+      "short_upright": "Pause and invert the logic; insight costs comfort.",
+      "short_reversed": "Hanging on to being stuck; let go to move.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/RWS_Tarot_12_Hanged_Man.jpg/250px-RWS_Tarot_12_Hanged_Man.jpg"
+    },
+    {
+      "id": "maj_13",
+      "name": "Death",
+      "arcana": "major",
+      "number": 13,
+      "keywords_upright": [
+        "ending",
+        "transition",
+        "clearing",
+        "rebirth"
+      ],
+      "keywords_reversed": [
+        "resistance",
+        "decay",
+        "dead weight"
+      ],
+      "short_upright": "Close the door so a real door can open.",
+      "short_reversed": "Rot instead of release; the purge is overdue.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/RWS_Tarot_13_Death.jpg/250px-RWS_Tarot_13_Death.jpg"
+    },
+    {
+      "id": "maj_14",
+      "name": "Temperance",
+      "arcana": "major",
+      "number": 14,
+      "keywords_upright": [
+        "blend",
+        "moderation",
+        "alchemy",
+        "patience"
+      ],
+      "keywords_reversed": [
+        "excess",
+        "imbalance",
+        "overcorrection"
+      ],
+      "short_upright": "Mix unlike things until they harmonize.",
+      "short_reversed": "All gas or all brake; find the middle craft.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/RWS_Tarot_14_Temperance.jpg/250px-RWS_Tarot_14_Temperance.jpg"
+    },
+    {
+      "id": "maj_15",
+      "name": "The Devil",
+      "arcana": "major",
+      "number": 15,
+      "keywords_upright": [
+        "bondage",
+        "temptation",
+        "materialism",
+        "shadow"
+      ],
+      "keywords_reversed": [
+        "release",
+        "awareness",
+        "detachment"
+      ],
+      "short_upright": "The chain is partly chosen; name it to loosen it.",
+      "short_reversed": "Seeing the trap opens the clasp.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/RWS_Tarot_15_Devil.jpg/250px-RWS_Tarot_15_Devil.jpg"
+    },
+    {
+      "id": "maj_16",
+      "name": "The Tower",
+      "arcana": "major",
+      "number": 16,
+      "keywords_upright": [
+        "upheaval",
+        "revelation",
+        "collapse",
+        "shock"
+      ],
+      "keywords_reversed": [
+        "averted disaster",
+        "denial",
+        "prolonged strain"
+      ],
+      "short_upright": "A false structure falls; the truth survives the dust.",
+      "short_reversed": "Slow crumble instead of swift break; rebuild anyway.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/RWS_Tarot_16_Tower.jpg/250px-RWS_Tarot_16_Tower.jpg"
+    },
+    {
+      "id": "maj_17",
+      "name": "The Star",
+      "arcana": "major",
+      "number": 17,
+      "keywords_upright": [
+        "hope",
+        "healing",
+        "inspiration",
+        "serenity"
+      ],
+      "keywords_reversed": [
+        "cynicism",
+        "drain",
+        "doubt"
+      ],
+      "short_upright": "After ruin, clear water; orient to what’s honest and gentle.",
+      "short_reversed": "Faith flickers; nurture it with small proofs.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/RWS_Tarot_17_Star.jpg/250px-RWS_Tarot_17_Star.jpg"
+    },
+    {
+      "id": "maj_18",
+      "name": "The Moon",
+      "arcana": "major",
+      "number": 18,
+      "keywords_upright": [
+        "dreams",
+        "fear",
+        "uncertainty",
+        "subconscious"
+      ],
+      "keywords_reversed": [
+        "clarity dawning",
+        "deception exposed",
+        "anxiety"
+      ],
+      "short_upright": "Fog and intuition; move by feel until shapes resolve.",
+      "short_reversed": "The trick clears; don’t chase every shadow.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/RWS_Tarot_18_Moon.jpg/250px-RWS_Tarot_18_Moon.jpg"
+    },
+    {
+      "id": "maj_19",
+      "name": "The Sun",
+      "arcana": "major",
+      "number": 19,
+      "keywords_upright": [
+        "vitality",
+        "success",
+        "joy",
+        "clarity"
+      ],
+      "keywords_reversed": [
+        "overexposure",
+        "ego",
+        "temporary cloud"
+      ],
+      "short_upright": "Light favors you; celebrate and share.",
+      "short_reversed": "Happiness muted by small clouds; keep perspective.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RWS_Tarot_19_Sun.jpg/250px-RWS_Tarot_19_Sun.jpg"
+    },
+    {
+      "id": "maj_20",
+      "name": "Judgement",
+      "arcana": "major",
+      "number": 20,
+      "keywords_upright": [
+        "awakening",
+        "reckoning",
+        "calling",
+        "absolution"
+      ],
+      "keywords_reversed": [
+        "self‑doubt",
+        "stagnation",
+        "denial"
+      ],
+      "short_upright": "Answer the call and rise; accept the past to move on.",
+      "short_reversed": "Refusing the summons keeps you in the waiting room.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RWS_Tarot_20_Judgement.jpg/250px-RWS_Tarot_20_Judgement.jpg"
+    },
+    {
+      "id": "maj_21",
+      "name": "The World",
+      "arcana": "major",
+      "number": 21,
+      "keywords_upright": [
+        "completion",
+        "wholeness",
+        "integration",
+        "travel"
+      ],
+      "keywords_reversed": [
+        "incompletion",
+        "loose ends",
+        "delays"
+      ],
+      "short_upright": "A cycle concludes; harvest and step through.",
+      "short_reversed": "Almost done isn’t done; tie the threads before starting anew.",
+      "decks": [
+        "rider-waite"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/RWS_Tarot_21_World.jpg/250px-RWS_Tarot_21_World.jpg"
+    }
+  ]
+}

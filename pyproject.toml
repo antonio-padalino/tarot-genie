@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tarot-genie"
+dynamic = ["version"]
+description = "Draw Tarot spreads as story prompts, in the terminal or as JSON."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Antonio Padalino" }]
+keywords = ["tarot", "writing-prompts", "creative-writing", "storytelling", "cli"]
+dependencies = ["rich>=13"]
+
+[project.urls]
+Homepage = "https://github.com/antonio-padalino/tarot-genie"
+
+[project.scripts]
+tarot-genie = "tarot_genie.cli:main"
+
+[tool.setuptools]
+packages = ["tarot_genie"]
+
+[tool.setuptools.package-data]
+tarot_genie = ["data/*.json"]
+
+[tool.setuptools.dynamic]
+version = { attr = "tarot_genie.__version__" }

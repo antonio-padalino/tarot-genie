@@ -1,0 +1,145 @@
+{
+  "three_card_ppf": {
+    "key": "three_card_ppf",
+    "name": "Three Cards — Past / Present / Future",
+    "description": "Classic timeline. Good for sketching an arc.",
+    "positions": [
+      {
+        "label": "Past",
+        "prompt": "Backstory or inciting wound."
+      },
+      {
+        "label": "Present",
+        "prompt": "Current state or dilemma."
+      },
+      {
+        "label": "Future",
+        "prompt": "Probable direction or resolution."
+      }
+    ]
+  },
+  "three_card_character_conflict_resolution": {
+    "key": "three_card_character_conflict_resolution",
+    "name": "Three Cards — Character / Conflict / Resolution",
+    "description": "Build a micro‑plot from protagonist to payoff.",
+    "positions": [
+      {
+        "label": "Character",
+        "prompt": "Protagonist’s drive, flaw, or posture."
+      },
+      {
+        "label": "Conflict",
+        "prompt": "Obstacle, antagonist, or turning point."
+      },
+      {
+        "label": "Resolution",
+        "prompt": "Outcome, lesson, or new equilibrium."
+      }
+    ]
+  },
+  "five_card_story_beats": {
+    "key": "five_card_story_beats",
+    "name": "Five Cards — Story Beats",
+    "description": "Hook → Rising action → Midpoint → Crisis → Climax/Aftermath.",
+    "positions": [
+      {
+        "label": "Hook",
+        "prompt": "Open with tension or curiosity."
+      },
+      {
+        "label": "Rising Action",
+        "prompt": "Complications stack."
+      },
+      {
+        "label": "Midpoint",
+        "prompt": "Reversal or revelation."
+      },
+      {
+        "label": "Crisis",
+        "prompt": "All seems lost; a choice."
+      },
+      {
+        "label": "Climax/Aftermath",
+        "prompt": "Showdown, then consequences."
+      }
+    ]
+  },
+  "relationship_6": {
+    "key": "relationship_6",
+    "name": "Relationship (6)",
+    "description": "Two people, their needs, friction, and path forward.",
+    "positions": [
+      {
+        "label": "You",
+        "prompt": "Your stance or need."
+      },
+      {
+        "label": "Them",
+        "prompt": "Their stance or need."
+      },
+      {
+        "label": "Bond",
+        "prompt": "What connects you."
+      },
+      {
+        "label": "Friction",
+        "prompt": "What strains the bond."
+      },
+      {
+        "label": "Advice",
+        "prompt": "What could help."
+      },
+      {
+        "label": "Outcome",
+        "prompt": "Likely direction now."
+      }
+    ]
+  },
+  "celtic_cross": {
+    "key": "celtic_cross",
+    "name": "Celtic Cross",
+    "description": "Broad diagnostic layout for complex situations.",
+    "positions": [
+      {
+        "label": "Significator",
+        "prompt": "Core of the matter now."
+      },
+      {
+        "label": "Crossing",
+        "prompt": "What opposes or assists."
+      },
+      {
+        "label": "Root",
+        "prompt": "Foundation / past cause."
+      },
+      {
+        "label": "Recent Past",
+        "prompt": "What’s fading."
+      },
+      {
+        "label": "Crowning",
+        "prompt": "Conscious aim / ideal."
+      },
+      {
+        "label": "Near Future",
+        "prompt": "What’s arising soon."
+      },
+      {
+        "label": "Self",
+        "prompt": "Your posture / role."
+      },
+      {
+        "label": "Environment",
+        "prompt": "Context / other forces."
+      },
+      {
+        "label": "Hopes & Fears",
+        "prompt": "Desires and anxieties."
+      },
+      {
+        "label": "Outcome",
+        "prompt": "Trajectory given current inputs."
+      }
+    ]
+  }
+}
